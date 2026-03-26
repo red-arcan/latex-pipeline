@@ -1,0 +1,66 @@
+% ======================================================
+%  LOGO
+% ======================================================
+
+\AddToShipoutPicture{%
+  \put(0,0){%
+    \raisebox{\paperheight}{%
+      \hspace{0.04\paperwidth}%
+      \raisebox{-2.3cm}{%
+        \makebox[0pt][t]{%
+          \includegraphics[height=1.5cm]{images/logo_mano.png}%
+        }%
+      }%
+    }%
+  }%
+}
+
+% ======================================================
+%  QR CODE
+% ======================================================
+
+\AddToShipoutPicture{%
+  \put(0,0){%
+    \raisebox{\paperheight}{%
+      \hspace{0.89\paperwidth}%
+      \raisebox{-1.6cm}{%
+        \makebox[0pt][t]{%
+          \qrcode[height=1.2cm]{\qrurl}%
+        }%
+      }%
+    }%
+  }%
+}
+
+% ======================================================
+%  SITO
+% ======================================================
+
+\AddToShipoutPicture{%
+  \put(0,0){%
+    \hspace{0.08\paperwidth}%
+    \raisebox{1.2cm}{%
+      \hspace{-0.7cm}%
+      {{\fontfamily{cmss}\selectfont\textcopyright~\the\year\ }%
+       {\outfitfont centroyep.it}}%
+    }%
+  }%
+}
+
+% ======================================================
+%  NUMERO PAGINA
+% ======================================================
+
+\AtEndDocument{\label{LastPage}}
+
+\AddToShipoutPicture{%
+  \put(0,0){%
+    \hspace{\paperwidth}%
+    \raisebox{1.2cm}{%
+      \hspace{-0.08\paperwidth}%
+      {\large\thepage/\pageref{LastPage}}%
+    }%
+  }%
+}
+
+
